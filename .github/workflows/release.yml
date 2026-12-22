@@ -68,7 +68,7 @@ jobs:
 
       # Publish via zero-release (OIDC Trusted Publishing)
       - name: Release
-        uses: teles/zero-release@v1.1.1
+        uses: zero-release/zero-release@v1.3.0
         env:
           NPM_CONFIG_PROVENANCE: true
           ZERO_RELEASE_NPM_ACCESS: public
